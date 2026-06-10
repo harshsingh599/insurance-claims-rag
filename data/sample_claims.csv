@@ -1,0 +1,16 @@
+claim_id,policy_number,claim_type,claim_status,date_filed,date_closed,claim_amount,settled_amount,policyholder_name,policyholder_age,region,incident_description,adjuster_notes
+CLM-10001,POL-88321,Auto,Settled,2025-01-12,2025-02-20,4800.00,4500.00,Raj Patel,34,London,Rear-end collision at traffic lights on A406; bumper and boot damage,Liability accepted by third party insurer; repair invoices verified
+CLM-10002,POL-77214,Home,Open,2025-03-04,,12500.00,,Sarah Mitchell,46,Manchester,Burst pipe in loft causing water damage to two bedrooms and ceiling collapse,Awaiting surveyor report; emergency drying equipment installed
+CLM-10003,POL-66102,Auto,Rejected,2025-02-18,2025-03-01,9200.00,0.00,James O'Connor,29,Birmingham,Vehicle theft from driveway overnight,Claim rejected - policy lapsed due to non-payment 14 days before incident
+CLM-10004,POL-55980,Health,Settled,2025-01-25,2025-02-10,2300.00,2300.00,Priya Sharma,52,London,Private physiotherapy following knee ligament injury,Pre-authorisation on file; full settlement within policy limits
+CLM-10005,POL-44873,Travel,Settled,2025-02-02,2025-02-28,1850.00,1600.00,Tom Becker,38,Leeds,Cancelled flight to Singapore and lost checked baggage,Airline compensation deducted; baggage settled at depreciated value
+CLM-10006,POL-33761,Home,Open,2025-04-11,,28000.00,,Amelia Hart,61,Bristol,Kitchen fire caused by faulty appliance; smoke damage throughout ground floor,Forensic report pending; appliance manufacturer notified for recovery
+CLM-10007,POL-22650,Auto,Settled,2025-03-15,2025-04-22,6700.00,6200.00,Daniel Kim,41,London,Side collision at roundabout; door panel and wing mirror damage,Split liability 70/30 in client favour; settlement adjusted accordingly
+CLM-10008,POL-11542,Health,Open,2025-05-01,,15400.00,,Fatima Hassan,57,Glasgow,Elective hip replacement surgery at private hospital,Awaiting consultant report and itemised hospital invoice
+CLM-10009,POL-99433,Travel,Rejected,2025-03-22,2025-04-05,950.00,0.00,Lucy Grant,27,Edinburgh,Missed connecting flight due to late arrival at airport,Rejected - policyholder arrived after check-in close; no covered delay cause
+CLM-10010,POL-88325,Auto,Settled,2025-04-08,2025-05-12,21500.00,19800.00,Mohammed Ali,49,Manchester,Multi-vehicle motorway collision; vehicle written off,Total loss settlement at market value less excess; salvage retained by insurer
+CLM-10011,POL-77218,Home,Settled,2025-02-14,2025-03-30,5400.00,5100.00,Grace Wong,36,London,Storm damage to roof tiles and garden fence,Weather event verified against Met Office data; standard excess applied
+CLM-10012,POL-66109,Pet,Open,2025-05-20,,3200.00,,Oliver Reed,33,Cardiff,Cruciate ligament surgery for labrador retriever,Vet treatment plan received; awaiting post-op invoice
+CLM-10013,POL-55984,Auto,Open,2025-05-28,,7800.00,,Hannah Foster,44,Liverpool,Vandalism - scratched paintwork and broken windscreen while parked,Police crime reference obtained; repair quote under review
+CLM-10014,POL-44877,Health,Settled,2025-03-09,2025-03-25,890.00,890.00,Arjun Mehta,31,London,Emergency dental treatment for cracked molar,Within annual dental limit; settled on first review
+CLM-10015,POL-33768,Travel,Settled,2025-04-17,2025-05-08,4200.00,3900.00,Emma Clarke,55,Newcastle,Medical emergency in Spain requiring hospital admission,EHIC offset applied; repatriation costs covered in full
